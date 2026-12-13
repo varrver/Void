@@ -19,5 +19,4 @@
   along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
 
-<manifest xmlns:tools="http://schemas.android.com/tools"
-    tools:ignore="MissingLeanbackLauncher,ImpliedTouchscreenHardware,MissingLeanbackSupport"/>
+<manifest xmlns:tools="http://schemas.android.com/tools" />

@@ -1,10 +1,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    tools:ignore="MissingLeanbackLauncher,ImpliedTouchscreenHardware,MissingLeanbackSupport">
+    xmlns:tools="http://schemas.android.com/tools">
 
     <application>
         <activity
             android:name="com.swordfish.lemuroid.ext.feature.savesync.ActivateGoogleDriveActivity"
-            android:theme="@style/InvisibleTheme"/>
+            android:theme="@style/InvisibleTheme" />
     </application>
 </manifest>
