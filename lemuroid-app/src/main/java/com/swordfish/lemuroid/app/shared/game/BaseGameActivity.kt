@@ -3,6 +3,7 @@ package com.swordfish.lemuroid.app.shared.game
 import android.app.Activity
 import android.content.Intent
 import android.content.SharedPreferences
+import android.content.pm.ActivityInfo
 import android.os.Bundle
 import android.view.KeyEvent
 import android.view.MotionEvent
@@ -124,6 +125,15 @@ abstract class BaseGameActivity : ImmersiveActivity() {
                     GameScreen(viewModel)
                 }
             }
+        }
+
+        lifecycleScope.launch {
+            requestedOrientation =
+                when (settingsManager.screenOrientation()) {
+                    "portrait" -> ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
+                    "landscape" -> ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
+                    else -> ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+                }
         }
 
         lifecycleScope.launch {

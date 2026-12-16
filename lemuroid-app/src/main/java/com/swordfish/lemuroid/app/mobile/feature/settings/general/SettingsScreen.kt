@@ -172,6 +172,16 @@ private fun GeneralSettings() {
             title = { Text(text = stringResource(id = R.string.settings_title_viewport_alignment)) },
             items = stringListResource(R.array.pref_key_viewport_alignment_display_names),
         )
+        LemuroidSettingsList(
+            state =
+                indexPreferenceState(
+                    R.string.pref_key_screen_orientation,
+                    "auto",
+                    stringListResource(R.array.pref_key_screen_orientation_values).toList(),
+                ),
+            title = { Text(text = stringResource(id = R.string.settings_title_screen_orientation)) },
+            items = stringListResource(R.array.pref_key_screen_orientation_display_names),
+        )
     }
 }
 
