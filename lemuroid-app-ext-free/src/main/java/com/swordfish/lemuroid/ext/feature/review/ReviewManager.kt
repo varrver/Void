@@ -3,7 +3,7 @@ package com.swordfish.lemuroid.ext.feature.review
 import android.app.Activity
 import android.content.Context
 
-// The real ReviewManager is implemented in the play version. This is basically stubbed.
+// In-app review is disabled in FOSS builds.
 class ReviewManager {
     suspend fun initialize(context: Context) {}
 

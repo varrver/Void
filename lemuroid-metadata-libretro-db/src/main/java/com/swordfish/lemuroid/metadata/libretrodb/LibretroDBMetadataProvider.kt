@@ -165,11 +165,6 @@ class LibretroDBMetadataProvider(private val ovgdbManager: LibretroDBManager) :
     ): String? {
         var systemName = system.libretroFullName
 
-        // Specific mame version don't have any thumbnails in Libretro database
-        if (system.id == SystemID.MAME2003PLUS) {
-            systemName = "MAME"
-        }
-
         if (name == null) {
             return null
         }

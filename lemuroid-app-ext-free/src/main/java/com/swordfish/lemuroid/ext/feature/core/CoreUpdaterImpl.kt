@@ -20,14 +20,12 @@
 package com.swordfish.lemuroid.ext.feature.core
 
 import android.content.Context
-import android.content.SharedPreferences
 import android.net.Uri
 import android.os.Build
 import com.swordfish.lemuroid.common.files.safeDelete
 import com.swordfish.lemuroid.common.kotlin.writeToFile
 import com.swordfish.lemuroid.lib.core.CoreUpdater
 import com.swordfish.lemuroid.lib.library.CoreID
-import com.swordfish.lemuroid.lib.preferences.SharedPreferencesHelper
 import com.swordfish.lemuroid.lib.storage.DirectoriesManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.asFlow
@@ -55,9 +53,7 @@ class CoreUpdaterImpl(
         context: Context,
         coreIDs: List<CoreID>,
     ) {
-        val sharedPreferences = SharedPreferencesHelper.getSharedPreferences(context.applicationContext)
         coreIDs.asFlow()
-            .onEach { retrieveAssets(it, sharedPreferences) }
             .onEach { retrieveFile(context, it) }
             .collect()
     }
@@ -67,14 +63,6 @@ class CoreUpdaterImpl(
         coreID: CoreID,
     ) {
         findBundledLibrary(context, coreID) ?: downloadCoreFromGithub(coreID)
-    }
-
-    private suspend fun retrieveAssets(
-        coreID: CoreID,
-        sharedPreferences: SharedPreferences,
-    ) {
-        CoreID.getAssetManager(coreID)
-            .retrieveAssetsIfNeeded(api, directoriesManager, sharedPreferences)
     }
 
     private suspend fun downloadCoreFromGithub(coreID: CoreID): File {

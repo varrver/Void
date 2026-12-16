@@ -54,6 +54,24 @@ object Migrations {
             }
         }
 
+    val VERSION_10_11: Migration =
+        object : Migration(10, 11) {
+            override fun migrate(database: SupportSQLiteDatabase) {
+                database.execSQL(
+                    """
+                    DELETE FROM datafiles
+                    WHERE gameId IN (
+                        SELECT id FROM games
+                        WHERE LOWER(systemId) NOT IN ('gb', 'gbc', 'gba')
+                    )
+                    """.trimIndent(),
+                )
+                database.execSQL(
+                    "DELETE FROM games WHERE LOWER(systemId) NOT IN ('gb', 'gbc', 'gba')",
+                )
+            }
+        }
+
     private fun migrateGamesTableToVersion10(database: SupportSQLiteDatabase) {
         database.execSQL(
             "ALTER TABLE games ADD COLUMN customName TEXT DEFAULT NULL",

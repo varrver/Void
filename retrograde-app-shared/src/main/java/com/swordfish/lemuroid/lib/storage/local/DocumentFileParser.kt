@@ -5,7 +5,6 @@ import com.swordfish.lemuroid.common.kotlin.calculateCrc32
 import com.swordfish.lemuroid.common.kotlin.toStringCRC32
 import com.swordfish.lemuroid.lib.storage.BaseStorageFile
 import com.swordfish.lemuroid.lib.storage.StorageFile
-import com.swordfish.lemuroid.lib.storage.scanner.SerialScanner
 import timber.log.Timber
 import java.util.zip.ZipEntry
 import java.util.zip.ZipInputStream
@@ -52,16 +51,14 @@ object DocumentFileParser {
     ): StorageFile {
         Timber.d("Processing zipped entry: ${entry.name}")
 
-        val diskInfo = SerialScanner.extractInfo(entry.name, zipInputStream)
-
         return StorageFile(
             entry.name,
             entry.size,
             entry.crc.toStringCRC32(),
-            diskInfo.serial,
+            null,
             baseStorageFile.uri,
             baseStorageFile.uri.path,
-            diskInfo.systemID,
+            null,
         )
     }
 
@@ -69,12 +66,8 @@ object DocumentFileParser {
         context: Context,
         baseStorageFile: BaseStorageFile,
     ): StorageFile {
-        val diskInfo =
-            context.contentResolver.openInputStream(baseStorageFile.uri)
-                ?.let { inputStream -> SerialScanner.extractInfo(baseStorageFile.name, inputStream) }
-
         val crc32 =
-            if (baseStorageFile.size < MAX_SIZE_CRC32 && diskInfo?.serial == null) {
+            if (baseStorageFile.size < MAX_SIZE_CRC32) {
                 context.contentResolver.openInputStream(baseStorageFile.uri)?.calculateCrc32()
             } else {
                 null
@@ -86,10 +79,10 @@ object DocumentFileParser {
             baseStorageFile.name,
             baseStorageFile.size,
             crc32,
-            diskInfo?.serial,
+            null,
             baseStorageFile.uri,
             baseStorageFile.uri.path,
-            diskInfo?.systemID,
+            null,
         )
     }
 

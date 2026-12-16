@@ -29,7 +29,7 @@ android {
             dimension = "cores"
         }
 
-        // Download cores on demand (from GooglePlay or GitHub)
+        // Download cores on demand from GitHub
         create("dynamic") {
             dimension = "cores"
         }
@@ -40,6 +40,27 @@ android {
             // Stripping created some issues with some libretro cores such as ppsspp
             keepDebugSymbols += setOf("*/*/*_libretro_android.so")
             useLegacyPackaging = true
+            excludes +=
+                setOf(
+                    "**/libcitra_libretro_android.so",
+                    "**/libdesmume_libretro_android.so",
+                    "**/libdosbox_pure_libretro_android.so",
+                    "**/libfbneo_libretro_android.so",
+                    "**/libfceumm_libretro_android.so",
+                    "**/libgenesis_plus_gx_libretro_android.so",
+                    "**/libhandy_libretro_android.so",
+                    "**/libmame2003_plus_libretro_android.so",
+                    "**/libmednafen_ngp_libretro_android.so",
+                    "**/libmednafen_pce_fast_libretro_android.so",
+                    "**/libmednafen_wswan_libretro_android.so",
+                    "**/libmelonds_libretro_android.so",
+                    "**/libmupen64plus_next_gles3_libretro_android.so",
+                    "**/libpcsx_rearmed_libretro_android.so",
+                    "**/libppsspp_libretro_android.so",
+                    "**/libprosystem_libretro_android.so",
+                    "**/libsnes9x_libretro_android.so",
+                    "**/libstella_libretro_android.so",
+                )
         }
         resources {
             excludes += setOf("META-INF/DEPENDENCIES", "META-INF/library_release.kotlin_module")

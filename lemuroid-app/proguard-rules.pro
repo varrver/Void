@@ -8,10 +8,6 @@
 ## Arch Components
 -keep class * implements android.arch.lifecycle.GeneratedAdapter {<init>(...);}
 
-## Fabric
--dontnote com.google.android.gms.**
--dontnote com.google.firebase.crash.FirebaseCrash
-
 ## Kotlin
 -dontwarn kotlin.**
 -dontnote kotlin.**
@@ -40,12 +36,6 @@
 
 ## Moshi
 -dontnote sun.misc.Unsafe
-
-## Google API
--dontwarn com.google.api.client.json.jackson2.JacksonFactory
--keepclassmembers class * {
-  @com.google.api.client.util.Key <fields>;
-}
 
 ## Guava
 -dontnote com.google.appengine.api.ThreadManager
