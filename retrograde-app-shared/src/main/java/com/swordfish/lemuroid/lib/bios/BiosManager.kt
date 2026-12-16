@@ -7,8 +7,6 @@ import com.swordfish.lemuroid.lib.library.SystemCoreConfig
 import com.swordfish.lemuroid.lib.library.db.entity.Game
 import com.swordfish.lemuroid.lib.storage.DirectoriesManager
 import com.swordfish.lemuroid.lib.storage.StorageFile
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 import timber.log.Timber
 import java.io.File
 import java.io.InputStream
@@ -54,21 +52,6 @@ class BiosManager(private val directoriesManager: DirectoriesManager) {
             }
     }
 
-    @Deprecated("Use the suspend variant")
-    fun getBiosInfo(): BiosInfo {
-        val bios =
-            SUPPORTED_BIOS.groupBy {
-                File(directoriesManager.getSystemDirectory(), it.libretroFileName).exists()
-            }.withDefault { listOf() }
-
-        return BiosInfo(bios.getValue(true), bios.getValue(false))
-    }
-
-    suspend fun getBiosInfoAsync(): BiosInfo =
-        withContext(Dispatchers.IO) {
-            getBiosInfo()
-        }
-
     fun tryAddBiosAfter(
         storageFile: StorageFile,
         inputStream: InputStream,
@@ -97,8 +80,6 @@ class BiosManager(private val directoriesManager: DirectoriesManager) {
     }
 
     private fun normalizeTimestamp(timestamp: Long) = (timestamp / 1000) * 1000
-
-    data class BiosInfo(val detected: List<Bios>, val notDetected: List<Bios>)
 
     companion object {
         private val SUPPORTED_BIOS: List<Bios> = emptyList()
