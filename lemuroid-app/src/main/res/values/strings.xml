@@ -38,6 +38,7 @@
     <string name="settings_description_hd_quality">Adjust the quality of HD mode</string>
 
     <string name="settings_title_viewport_alignment">Viewport alignment</string>
+    <string name="settings_title_screen_orientation">Screen orientation</string>
 
     <string name="settings_title_immersive_mode">Immersive mode</string>
     <string name="settings_description_immersive_mode">Dynamically colors the background based on game visuals</string>
@@ -51,14 +52,6 @@
     <string name="settings_gamepad_category_general">General</string>
     <string name="settings_gamepad_title_reset_bindings">Reset bindings</string>
     <string name="settings_gamepad_title_game_menu">Menu</string>
-
-    <string name="settings_title_open_cores_selection">Change Cores</string>
-    <string name="settings_description_open_cores_selection">Select which core is associated to a system</string>
-
-    <string name="settings_title_display_bios_info">BIOS</string>
-    <string name="settings_description_display_bios_info">Display detected and supported BIOS files</string>
-    <string name="settings_bios_category_detected">Detected</string>
-    <string name="settings_bios_category_not_detected">Supported</string>
 
     <string name="settings_title_reset_settings">Factory reset</string>
     <string name="settings_description_reset_settings">Reset Lemuroid to its factory settings</string>
@@ -212,6 +205,10 @@
     <string name="viewport_alignment_names_top">Top</string>
     <string name="viewport_alignment_names_center">Center</string>
     <string name="viewport_alignment_names_bottom">Bottom</string>
+
+    <string name="screen_orientation_names_auto">Auto</string>
+    <string name="screen_orientation_names_portrait">Portrait</string>
+    <string name="screen_orientation_names_landscape">Landscape</string>
 
     <string name="haptic_feedback_mode_names_none">None</string>
     <string name="haptic_feedback_mode_names_press">Press</string>

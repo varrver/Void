@@ -2,9 +2,7 @@
 <resources>
     <string name="pref_key_rescan" translatable="false">rescan</string>
     <string name="pref_key_stop_rescan" translatable="false">stop_rescan</string>
-    <string name="pref_key_display_bios_info" translatable="false">display_bios_info</string>
     <string name="pref_key_advanced_settings" translatable="false">advanced_settings</string>
-    <string name="pref_key_open_cores_selection" translatable="false">open_cores_selection</string>
     <string name="pref_key_open_gamepad_settings" translatable="false">open_gamepad_settings</string>
     <string name="pref_key_open_save_sync_settings" translatable="false">open_save_sync_settings</string>
     <string name="pref_key_save_sync_force_refresh" translatable="false">save_sync_force_refresh</string>
@@ -29,6 +27,7 @@
     <string name="pref_key_shader_filter" translatable="false">shader_filter_0</string>
     <string name="pref_key_hd_mode" translatable="false">hd_mode</string>
     <string name="pref_key_viewport_alignment" translatable="false">viewport_alignment</string>
+    <string name="pref_key_screen_orientation" translatable="false">screen_orientation</string>
 
     <string-array translatable="false" name="pref_key_haptic_feedback_mode_values">
         <item>none</item>
@@ -68,5 +67,17 @@
         <item>@string/viewport_alignment_names_top</item>
         <item>@string/viewport_alignment_names_center</item>
         <item>@string/viewport_alignment_names_bottom</item>
+    </string-array>
+
+    <string-array translatable="false" name="pref_key_screen_orientation_values">
+        <item>auto</item>
+        <item>portrait</item>
+        <item>landscape</item>
+    </string-array>
+
+    <string-array translatable="false" name="pref_key_screen_orientation_display_names">
+        <item>@string/screen_orientation_names_auto</item>
+        <item>@string/screen_orientation_names_portrait</item>
+        <item>@string/screen_orientation_names_landscape</item>
     </string-array>
 </resources>
