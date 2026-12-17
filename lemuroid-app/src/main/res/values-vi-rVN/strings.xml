@@ -162,4 +162,8 @@
     <string name="haptic_feedback_mode_names_press">Nhấn</string>
     <string name="haptic_feedback_mode_names_press_release">Nhấn &amp; thả</string>
     <string name="tilt_configuration_analog_left">Analog Trái</string>
+    <string name="game_loading_download_core">Đang tải lõi xuống…</string>
+    <string name="installing_core_notification_title">Đang cập nhật lõi</string>
+    <string name="installing_core_notification_message">Việc này có thể mất một vài phút</string>
+    <string name="game_loader_error_load_core">Lõi libretro không tải được. Hãy đảm bảo thiết bị của bạn được kết nối internet và thử quét lại thư viện. Nếu vấn đề này vẫn tiếp diễn, có thể lõi này không được hỗ trợ trên thiết bị của bạn.</string>
 </resources>

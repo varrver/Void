@@ -1,7 +1,6 @@
 package com.swordfish.lemuroid.app
 
 import android.annotation.SuppressLint
-import android.content.Context
 import androidx.startup.AppInitializer
 import androidx.work.ListenableWorker
 import coil.ImageLoader
@@ -11,7 +10,6 @@ import com.swordfish.lemuroid.app.shared.covers.CoverUtils
 import com.swordfish.lemuroid.app.shared.startup.GameProcessInitializer
 import com.swordfish.lemuroid.app.shared.startup.MainProcessInitializer
 import com.swordfish.lemuroid.app.utils.android.isMainProcess
-import com.swordfish.lemuroid.ext.feature.context.ContextHandler
 import com.swordfish.lemuroid.lib.injection.HasWorkerInjector
 import dagger.android.AndroidInjector
 import dagger.android.DispatchingAndroidInjector
@@ -36,11 +34,6 @@ class LemuroidApplication : DaggerApplication(), HasWorkerInjector, ImageLoaderF
         AppInitializer.getInstance(this).initializeComponent(initializeComponent)
 
         DynamicColors.applyToActivitiesIfAvailable(this)
-    }
-
-    override fun attachBaseContext(base: Context) {
-        super.attachBaseContext(base)
-        ContextHandler.attachBaseContext(base)
     }
 
     override fun applicationInjector(): AndroidInjector<out DaggerApplication> {

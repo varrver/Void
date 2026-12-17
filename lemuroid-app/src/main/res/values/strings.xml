@@ -222,4 +222,10 @@
     <string name="tilt_configuration_buttons_l1_r1">L1 - R1</string>
     <string name="tilt_configuration_buttons_l2_r2">L2 - R2</string>
 
+    <string name="game_loading_download_core">Downloading core…</string>
+
+    <string name="installing_core_notification_title">Updating Cores</string>
+    <string name="installing_core_notification_message">This can take up to a few minutes</string>
+
+    <string name="game_loader_error_load_core">The Libretro core was not loaded. Make sure your device is connected to internet and try to rescan your library. If the issue persist this core might not be supported on your device.</string>
 </resources>

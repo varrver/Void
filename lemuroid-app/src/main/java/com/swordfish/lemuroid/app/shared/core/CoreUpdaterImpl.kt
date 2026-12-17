@@ -17,7 +17,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package com.swordfish.lemuroid.ext.feature.core
+package com.swordfish.lemuroid.app.shared.core
 
 import android.content.Context
 import android.net.Uri

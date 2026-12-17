@@ -1,4 +1,4 @@
-package com.swordfish.lemuroid.ext.feature.savesync
+package com.swordfish.lemuroid.app.shared.savesync
 
 import android.app.Activity
 import android.content.Context

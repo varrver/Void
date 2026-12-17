@@ -123,4 +123,7 @@
         \n\n אם אף אחד מהפתרונות לא עזר, ייתכן שהמשחק/הליבה אינם נתמכים במכשיר זה.
     </string>
     <string name="error_message_incompatible_state">מצב שמירה זה אינו נתמך על ידי גרסת הליבה הנוכחית. טען את השמירה האחרונה שבוצעה על ידי המשחק (in-game) או לחלופין, התקן גרסה ישנה יותר של Lemuroid.</string>
+    <string name="game_loading_download_core">מוריד ליבה…</string>
+    <string name="installing_core_notification_title">מעדכן ליבות</string>
+    <string name="installing_core_notification_message">פעולה זו עשויה להימשך כמה דקות</string>
 </resources>

@@ -14,13 +14,12 @@ The root project is named `Void`, but the app, namespace, and app ID are still L
 
 ## Variants
 
-Two flavor dimensions:
+One flavor dimension:
 
-- `opensource`: only `free` (FOSS) remains; the Play flavor was removed.
 - `cores`: `bundle` (cores inside APK) vs `dynamic` (cores downloaded from GitHub at runtime)
 
-Tasks: `assembleFreeBundleDebug`, `assembleFreeDynamicDebug` (plus `Release`). `assembleFreeDebug` is ambiguous; `assembleDebug`
-builds both debug variants.
+Tasks: `assembleBundleDebug`, `assembleDynamicDebug` (plus `Release`). `assembleDebug` builds both
+debug variants.
 
 `lemuroid-cores/update_cores.ipy` refreshes core binaries and creates the symlinks under
 `lemuroid-cores/bundled-cores/src/main/jniLibs/`. Prefer bumping the submodule or using that
@@ -36,7 +35,6 @@ script; do not hand-edit the `.so` files.
   uses `-Xcontext-receivers`).
 - `lemuroid-metadata-libretro-db` — libretro-db metadata provider.
 - `retrograde-util` — shared utilities.
-- `lemuroid-app-ext-free` — FOSS core updater plus no-op review and save-sync implementations.
 - `baselineprofile` — baseline profile generator and startup macrobenchmarks (instrumentation).
 - `lemuroid-cores` submodule / `bundled-cores` — prebuilt libretro cores.
 
@@ -62,11 +60,11 @@ There are no JVM/unit test source sets. Do not claim tests pass.
 
 - CI (`.github/workflows/checkstyle.yml`): `./gradlew assembleDebug ktlintCheck` on JDK 17.
 - Formatting: 4 spaces, 120 columns, final newline, `ktlint`. Run `./gradlew ktlintFormat`.
-- A full build is the real compile check: preferably `./gradlew assembleFreeBundleDebug` (or the
+- A full build is the real compile check: preferably `./gradlew assembleBundleDebug` (or the
   variant matching your change), not just `compile*`.
 
 ## Release
 
-Pushing a tag runs `.github/workflows/publish.yml` and builds `assembleFreeDynamic`, which requires
+Pushing a tag runs `.github/workflows/publish.yml` and builds `assembleDynamic`, which requires
 the release keystore secrets. Bump `versionCode`/`versionName` in `lemuroid-app/build.gradle.kts`
 and keep the `lemuroid-cores` submodule tag aligned with `versionName` (see the comment there).

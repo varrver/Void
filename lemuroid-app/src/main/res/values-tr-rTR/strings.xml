@@ -184,4 +184,8 @@ $SYSTEMS.
     <string name="tilt_configuration_buttons_l_r">L - R</string>
     <string name="tilt_configuration_buttons_l1_r1">L1 - R1</string>
     <string name="tilt_configuration_buttons_l2_r2">L2 - R2</string>
+    <string name="game_loading_download_core">Çekirdek indiriliyor…</string>
+    <string name="installing_core_notification_title">Çekirdekler güncelleniyor</string>
+    <string name="installing_core_notification_message">Bu işlem bir kaç dakika sürebilir</string>
+    <string name="game_loader_error_load_core">Libretro çekirdeği yüklenemedi. Cihazınızın ağa bağlı olduğundan emin olun ve kütüphanenizi yeniden taramayı deneyin. Sorun devam ediyorsa çekirdek cihazınız tarafından desteklenmiyor olabilir.</string>
 </resources>

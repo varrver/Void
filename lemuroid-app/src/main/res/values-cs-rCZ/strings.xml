@@ -182,4 +182,8 @@
     <string name="tilt_configuration_buttons_l_r">L – R</string>
     <string name="tilt_configuration_buttons_l1_r1">L1 – R1</string>
     <string name="tilt_configuration_buttons_l2_r2">L2 – R2</string>
+    <string name="game_loading_download_core">Stahuji jádro…</string>
+    <string name="installing_core_notification_title">Aktualizuji jádra</string>
+    <string name="installing_core_notification_message">Tohle může zabrat až několik minut</string>
+    <string name="game_loader_error_load_core">Jádro Libretro nebylo načteno. Ujistěte se, že je vaše zařízení připojeno k internetu a zkuste znovu naskenovat knihovnu. Pokud problém přetrvává, nemusí být toto jádro podporováno vaším zařízením.</string>
 </resources>

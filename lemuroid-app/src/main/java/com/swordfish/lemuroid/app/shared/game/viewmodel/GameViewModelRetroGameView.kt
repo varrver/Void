@@ -267,7 +267,7 @@ class GameViewModelRetroGameView(
     private fun getLoadingMessage(loadingState: GameLoader.LoadingState): String {
         return when (loadingState) {
             is GameLoader.LoadingState.LoadingCore -> {
-                appContext.getString(com.swordfish.lemuroid.ext.R.string.game_loading_download_core)
+                appContext.getString(R.string.game_loading_download_core)
             }
 
             is GameLoader.LoadingState.LoadingGame -> {
@@ -362,7 +362,7 @@ class GameViewModelRetroGameView(
                     appContext.getString(R.string.game_loader_error_generic)
                 }
                 is GameLoaderError.LoadCore -> {
-                    appContext.getString(com.swordfish.lemuroid.ext.R.string.game_loader_error_load_core)
+                    appContext.getString(R.string.game_loader_error_load_core)
                 }
                 is GameLoaderError.LoadGame -> {
                     appContext.getString(R.string.game_loader_error_load_game)

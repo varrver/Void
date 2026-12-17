@@ -183,4 +183,8 @@
     <string name="tilt_configuration_buttons_l_r">L - R</string>
     <string name="tilt_configuration_buttons_l1_r1">L1- R1</string>
     <string name="tilt_configuration_buttons_l2_r2">L2 - R2</string>
+    <string name="game_loading_download_core">Pobieranie rdzenia…</string>
+    <string name="installing_core_notification_title">Aktualizowanie rdzeni</string>
+    <string name="installing_core_notification_message">Może to zająć do kilku minut</string>
+    <string name="game_loader_error_load_core">Rdzeń Libretro nie został załadowany. Upewnij się, że urządzenie jest połączone z Internetem i spróbuj ponownie przeskanować bibliotekę. Jeśli problem będzie się powtarzał, ten rdzeń może nie być obsługiwany na Twoim urządzeniu.</string>
 </resources>

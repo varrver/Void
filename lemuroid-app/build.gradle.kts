@@ -14,15 +14,9 @@ android {
         versionName = "1.17.0" // Always remember to update Cores Tag!
         applicationId = "com.swordfish.lemuroid"
     }
-    flavorDimensions += listOf("opensource", "cores")
-
-    // Since some dependencies are closed source we make a completely free as in free speech variant.
+    flavorDimensions += listOf("cores")
 
     productFlavors {
-
-        create("free") {
-            dimension = "opensource"
-        }
 
         // Include cores in the final apk
         create("bundle") {
@@ -123,8 +117,6 @@ dependencies {
     implementation(deps.libs.androidx.profileInstaller)
 
     "bundleImplementation"(project(":bundled-cores"))
-
-    "freeImplementation"(project(":lemuroid-app-ext-free"))
 
     implementation(deps.libs.androidx.navigation.navigationFragment)
     implementation(deps.libs.androidx.navigation.navigationUi)

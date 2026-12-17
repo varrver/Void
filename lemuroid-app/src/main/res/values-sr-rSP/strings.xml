@@ -183,4 +183,8 @@
     <string name="tilt_configuration_buttons_l_r">Леви тастер - Десни тастер</string>
     <string name="tilt_configuration_buttons_l1_r1">Леви тастер 1 - Десни тастер 1</string>
     <string name="tilt_configuration_buttons_l2_r2">Леви тастер 2 - Десни тастер 2</string>
+    <string name="game_loading_download_core">Преузимање језгра…</string>
+    <string name="installing_core_notification_title">Ажурирање језгара</string>
+    <string name="installing_core_notification_message">Ово може потрајати до неколико минута</string>
+    <string name="game_loader_error_load_core">Libretro језгро није учитано. Проверите да ли је Ваш уређај повезан на Интернет и покушајте да поново скенирате библиотеку. Ако се ова грешка понавља могуће је да ово језгро није подржано на Вашем уређају.</string>
 </resources>

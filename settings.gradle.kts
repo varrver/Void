@@ -13,7 +13,6 @@ include(
     ":lemuroid-touchinput",
     ":lemuroid-app",
     ":lemuroid-metadata-libretro-db",
-    ":lemuroid-app-ext-free",
     ":bundled-cores",
     ":baselineprofile"
 )
